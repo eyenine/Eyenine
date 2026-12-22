@@ -23,6 +23,7 @@ I study how to keep software and machine-learning systems secure as quantum comp
 
 | Project | Status |
 |---|---|
+| **[When does a quantum second opinion help vehicle intrusion detection?](https://github.com/eyenine/Hybrid-Quantum-Classical-Study)** 4-qubit quantum-kernel SVM (PennyLane) vs. matched classical kernel on automotive CAN traffic, with LLM routing and per-vehicle calibration | Manuscript, internal review |
 | **Silent Downgrades:** security regressions introduced by LLM coding agents during post-quantum migration of automotive software (V2X signing, OTA verification, ECU crypto), and a policy gate to prevent them | In progress |
 | **Mobility Decides Who Is Heard:** coupling-controlled evaluation and a memory-based defense for Byzantine-robust vehicular federated learning | Under review |
 | **Context-Aware Agentic AI for Adaptive Network Intrusion Detection** | Under review |
@@ -40,6 +41,7 @@ I study how to keep software and machine-learning systems secure as quantum comp
 ## Tools
 
 **Languages:** Python · C/C++ · Java · JavaScript · MATLAB
+**Quantum:** PennyLane · quantum kernel methods · quantum machine learning
 **ML & research:** scikit-learn · TensorFlow · federated learning · explainable AI
 **Systems:** Linux · Git · Docker · MySQL · Spring Boot · React
 
